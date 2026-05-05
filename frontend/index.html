@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Auto-Suggest</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="wrapper">
+        <h1>Auto-Suggest Demo</h1>
+        <p class="hint">Start typing to find a food item (min. 2 characters)</p>
+
+        <div class="search-container">
+            <input
+                type="text"
+                id="search-input"
+                placeholder="e.g. banana, chick, tom..."
+                autocomplete="off"
+                spellcheck="false"
+            >
+            <ul id="results-list" class="results-list hidden" role="listbox"></ul>
+        </div>
+
+        <p id="status-message" class="status-message" aria-live="polite"></p>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
